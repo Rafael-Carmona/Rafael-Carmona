@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Rafael Carmona - Engenharia da Computação" />
+</p>
+
+<br>
+
 # Olá! Eu sou o Rafael 👋
 
 🎓 Estudante de Engenharia da Computação  
