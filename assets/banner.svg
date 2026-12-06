@@ -1,66 +1,50 @@
 
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#080808"/>
-      <stop offset="55%" stop-color="#160707"/>
+      <stop offset="55%" stop-color="#190707"/>
       <stop offset="100%" stop-color="#050505"/>
     </linearGradient>
     <linearGradient id="red" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#8b0000"/>
-      <stop offset="50%" stop-color="#ff2020"/>
+      <stop offset="50%" stop-color="#ff3030"/>
       <stop offset="100%" stop-color="#8b0000"/>
     </linearGradient>
-    <pattern id="grid" width="35" height="35" patternUnits="userSpaceOnUse">
-      <path d="M35 0H0V35" fill="none" stroke="#ff2020" stroke-opacity=".10" stroke-width="1"/>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ff2020" stroke-opacity=".10"/>
     </pattern>
   </defs>
 
-  <rect width="1200" height="300" fill="url(#bg)"/>
-  <rect width="1200" height="300" fill="url(#grid)"/>
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#grid)"/>
 
-  <g fill="none" stroke="#ff2020" opacity=".65">
-    <path d="M0 55H150L190 95H300" stroke-width="2"/>
-    <path d="M0 75H125L165 115H260" stroke-width="1"/>
-    <path d="M1200 55H1050L1010 95H930" stroke-width="2"/>
-    <path d="M1200 75H1075L1035 115H960" stroke-width="1"/>
-    <path d="M0 245H180L215 210H300" stroke-width="2"/>
-    <path d="M1200 245H1020L985 210H900" stroke-width="2"/>
+  <g fill="none" stroke="#ff3030" opacity=".55">
+    <path d="M0 75H170L220 125H340" stroke-width="2"/>
+    <path d="M0 95H145L195 145H300"/>
+    <path d="M1200 75H1030L980 125H860" stroke-width="2"/>
+    <path d="M1200 95H1055L1005 145H900"/>
+    <path d="M0 345H180L225 300H340"/>
+    <path d="M1200 345H1020L975 300H860"/>
   </g>
 
-  <g transform="translate(155 150)" fill="none" stroke="url(#red)" stroke-width="5">
-    <path d="M0 -85L70 -55V15C70 60 35 85 0 105C-35 85 -70 60 -70 15V-55Z"/>
-    <rect x="-25" y="-15" width="50" height="42" rx="7"/>
-    <path d="M-15 -15V-30A15 15 0 0 1 15 -30V-15"/>
-    <circle cx="0" cy="5" r="4" fill="#ff2020"/>
+  <g transform="translate(190 205)" fill="none" stroke="url(#red)" stroke-width="7">
+    <path d="M0 -115L95 -75V25C95 90 45 125 0 150C-45 125 -95 90 -95 25V-75Z"/>
+    <rect x="-37" y="-20" width="74" height="62" rx="10"/>
+    <path d="M-22 -20V-43A22 22 0 0 1 22 -43V-20"/>
+    <circle cx="0" cy="8" r="7" fill="#ff3030"/>
+    <path d="M0 15V27"/>
   </g>
 
-  <g opacity=".45" stroke="#ff2020" fill="none">
-    <circle cx="155" cy="150" r="112" stroke-width="1"/>
-    <circle cx="155" cy="150" r="120" stroke-width="1" stroke-dasharray="5 12"/>
+  <g fill="#ff3030" opacity=".8">
+    <circle cx="70" cy="75" r="4"/>
+    <circle cx="1120" cy="345" r="4"/>
+    <circle cx="1030" cy="70" r="3"/>
   </g>
 
-  <g fill="#ff2020" opacity=".8">
-    <circle cx="60" cy="35" r="3"/>
-    <circle cx="300" cy="250" r="3"/>
-    <circle cx="1080" cy="35" r="3"/>
-    <circle cx="1120" cy="260" r="3"/>
-  </g>
-
-  <g font-family="Arial, Helvetica, sans-serif">
-    <text x="350" y="125" fill="#f5f5f5" font-size="65" font-weight="700" letter-spacing="1">RAFAEL</text>
-    <text x="590" y="125" fill="#ff3030" font-size="65" font-weight="700" letter-spacing="1">CARMONA</text>
-    <path d="M352 148H850" stroke="#ff2020" stroke-width="3"/>
-    <text x="355" y="190" fill="#d0d0d0" font-size="23" letter-spacing="5">ENGENHARIA DA COMPUTAÇÃO</text>
-    <text x="355" y="235" fill="#ff5555" font-size="16" letter-spacing="4">APRENDER  •  DESENVOLVER  •  PROTEGER</text>
-  </g>
-
-  <g transform="translate(1050 145)" fill="none" stroke="#ff3030" stroke-width="5">
-    <path d="M-35 -25L-65 0L-35 25"/>
-    <path d="M35 -25L65 0L35 25"/>
-    <path d="M15 -40L-15 40"/>
-  </g>
-
-  <path d="M0 290H1200" stroke="#ff2020" stroke-width="2" opacity=".8"/>
-  <path d="M20 20H55M20 20V55M1180 20H1145M1180 20V55" stroke="#ff2020" stroke-width="4" fill="none"/>
+  <text x="350" y="175" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="bold" letter-spacing="3">RAFAEL CARMONA</text>
+  <rect x="355" y="205" width="610" height="4" rx="2" fill="url(#red)"/>
+  <text x="355" y="260" fill="#ff4040" font-family="Arial, Helvetica, sans-serif" font-size="25" letter-spacing="5">ENGENHARIA DA COMPUTAÇÃO</text>
+  <text x="355" y="315" fill="#b8b8b8" font-family="Arial, Helvetica, sans-serif" font-size="21" letter-spacing="3">CYBERSECURITY  •  SOFTWARE  •  TECHNOLOGY</text>
+  <text x="355" y="365" fill="#777777" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="4">LEARN  /  BUILD  /  PROTECT</text>
 </svg>
